@@ -1,0 +1,12 @@
+import java.util.Arrays;
+
+public class StringSort {
+    public static void main(String[] args) 
+        String[] words = {"Banana", "Apple", "Mango", "Pineapple", "Orange"};
+        Arrays.sort(words);
+        System.out.println("Sorted Strings Alphabetically:");
+        for (String word : words) {
+            System.out.println(word);
+        }
+    }
+}
